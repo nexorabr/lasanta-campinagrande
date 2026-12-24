@@ -1,0 +1,87 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>La Santa Doçaria | Campina Grande</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Albert+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--f:#17301f;--f2:#234531;--sal:#dbe8cf;--sal2:#c5d9b6;--ros:#e9a3b0;--mad:#b9793a;--cr:#fbf7ec;--tx:#1d2a20;--pad:22px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font:17px/1.55 'Albert Sans',sans-serif;color:var(--tx);background:var(--cr);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Caprasimo,serif;font-weight:400;line-height:1.05}
+section{padding:64px var(--pad)}
+.wrap{max-width:1120px;margin:0 auto}
+.bt{display:inline-block;background:var(--ros);color:var(--f);font-weight:700;padding:14px 22px;border-radius:6px;text-decoration:none;border:2px solid var(--f);box-shadow:4px 4px 0 var(--f)}
+.lab{font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;margin-bottom:14px;display:block}
+.hero{background:var(--f);color:var(--cr);padding:0}
+.hero .pic{aspect-ratio:4/4.2;overflow:hidden}.hero .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 70%}
+.hero .tx{padding:36px var(--pad) 56px}
+.hero .lab{color:var(--ros)}
+.hero h1{font-size:clamp(46px,13vw,92px);margin-bottom:18px}
+.hero p{max-width:34ch;margin-bottom:26px;color:#e4ecd9}
+@media(min-width:860px){.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:640px}.hero .pic{aspect-ratio:auto;order:2}.hero .tx{align-self:center;padding:60px}}
+.faixa{background:var(--ros);color:var(--f);text-align:center;padding:28px var(--pad)}
+.faixa b{font-family:Caprasimo,serif;font-size:56px;font-weight:400;display:block;line-height:1}
+.vit{background:var(--sal)}
+.vit h2,.casa h2,.gal h2,.ped h2,.duv h2,.hor h2,.dep h2{font-size:clamp(34px,9vw,56px);margin-bottom:12px}
+.vit .lab{color:var(--f2)}
+.vit .sub{margin-bottom:30px;max-width:46ch}
+.grid{display:grid;gap:26px}
+@media(min-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.card{background:var(--cr);border:2px solid var(--f);box-shadow:6px 6px 0 var(--f2);min-width:0;display:flex;flex-direction:column}
+.card .pic{aspect-ratio:4/3.4;overflow:hidden;border-bottom:2px solid var(--f)}.card .pic img{width:100%;height:100%;object-fit:cover}
+.card .tx{padding:22px;display:flex;flex-direction:column;gap:10px;align-items:flex-start;flex:1}
+.card h3{font-size:30px}.card .n{font-size:13px;font-weight:700;color:var(--mad);letter-spacing:.1em}
+.card .bt{margin-top:auto;font-size:16px}
+.casa{background:var(--f);color:var(--cr)}.casa .lab{color:var(--ros)}
+.casa .duo{display:grid;gap:22px;margin-top:28px}
+@media(min-width:760px){.casa .duo{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.casa .pic{aspect-ratio:4/3;overflow:hidden;border:2px solid var(--sal)}.casa .pic img{width:100%;height:100%;object-fit:cover}
+.casa p.t{max-width:50ch;color:#dfe9d3}
+.frase{background:var(--sal2);text-align:center;padding:90px var(--pad)}
+.frase p{font-family:Caprasimo,serif;font-size:clamp(34px,9vw,70px);line-height:1.08;max-width:15ch;margin:0 auto;color:var(--f)}
+.frase small{display:block;margin-top:20px;font-size:14px;letter-spacing:.12em;text-transform:uppercase}
+.gal .g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:26px}
+.gal .g div{aspect-ratio:1/1;overflow:hidden;border:2px solid var(--f)}.gal .g div:nth-child(3n){grid-column:1/-1;aspect-ratio:16/9}
+.gal img{width:100%;height:100%;object-fit:cover}
+.dep{background:var(--sal)}
+blockquote{background:var(--cr);border:2px solid var(--f);padding:24px;margin-top:20px}blockquote p{margin-bottom:12px}cite{font-weight:700;font-style:normal;color:var(--f2)}
+.ped{background:var(--f);color:var(--cr)}.ped .lab{color:var(--ros)}
+form{margin-top:24px;display:grid;gap:16px}fieldset{border:0;display:grid;gap:10px;padding:0}legend{font-weight:700;margin-bottom:8px}
+form label{display:flex;gap:10px;align-items:center;padding:14px;border:2px solid var(--sal2);background:var(--f2);cursor:pointer}
+form label:has(input[type=checkbox]:checked){background:var(--ros);color:var(--f);border-color:var(--ros)}
+form label:has(:focus-visible){outline:3px solid var(--cr);outline-offset:2px}
+form input[type=text]{width:100%;padding:14px;font:inherit;border:2px solid var(--sal2);background:var(--cr);color:var(--tx)}
+[data-msg]{padding:16px;background:var(--cr);color:var(--tx);border-left:6px solid var(--ros)}
+.duv details{border-bottom:2px solid var(--f);padding:18px 0}.duv summary{font-weight:700;cursor:pointer;font-size:19px}.duv details p{margin-top:10px;max-width:56ch}
+.hor{background:var(--sal2)}.hor .rows{margin:20px 0;display:grid;gap:0}.hor .rows div{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:2px solid var(--f)}
+.hor address{font-style:normal;margin-bottom:22px}
+footer{background:var(--f);color:var(--cr);padding:36px var(--pad) 120px;text-align:center}footer b{font-family:Caprasimo,serif;font-weight:400;font-size:28px}
+.fix{position:fixed;left:16px;right:16px;bottom:16px;z-index:9;transform:translateY(170%);transition:transform .3s;text-align:center}.fix.on{transform:none}
+@media(min-width:860px){.fix{left:auto;width:260px}}
+</style></head><body>
+<header class="hero"><div class="pic" data-entra="foto"><img src="img/topo.jpg" alt="Bomba com chocolate granulado no prato" width="1040" height="1560"></div>
+<div class="tx"><span class="lab" data-abre="0">Confeitaria · Campina Grande</span><h1 data-abre="1">La Santa Doçaria</h1><p data-abre="2">Bomba, bolo e docinhos de chocolate na vitrine. Escolha o que quer e peça pelo WhatsApp.</p><div data-abre="3"><a data-btn class="bt" href="https://wa.me/5583991054520?text=Oi%2C%20La%20Santa%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></div></header>
+<div class="faixa"><b>4,8</b>nota no Google, com 157 avaliações</div>
+<section class="vit" id="vitrine"><div class="wrap"><span class="lab">A vitrine</span><h2>O que tem na casa</h2><p class="sub">Seis jeitos de começar o pedido. Toque em um e a mensagem já sai pronta.</p><div class="grid"><article class="card" data-entra="sobe"><div class="pic"><img src="img/bomba.jpg" alt="Bomba com chocolate" loading="lazy" width="1200" height="900"></div><div class="tx"><span class="n">01</span><h3>Bomba com chocolate</h3><p>Massa dourada com recheio cremoso e cobertura de chocolate granulado.</p><a data-btn class="bt" href="https://wa.me/5583991054520?text=Oi%2C%20La%20Santa%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Bomba%20com%20chocolate.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir bomba</a></div></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/bolo.jpg" alt="Bolo de chocolate com morangos" loading="lazy" width="1200" height="900"></div><div class="tx"><span class="n">02</span><h3>Bolo de chocolate com morangos</h3><p>Camadas de chocolate, cobertura escura e morangos por cima, na vitrine.</p><a data-btn class="bt" href="https://wa.me/5583991054520?text=Oi%2C%20La%20Santa%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Bolo%20de%20chocolate%20com%20morangos.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir bolo</a></div></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/docinhos.jpg" alt="Docinhos de chocolate" loading="lazy" width="1200" height="900"></div><div class="tx"><span class="n">03</span><h3>Docinhos de chocolate</h3><p>Bolinhas passadas no cacau, servidas em travessa de vidro.</p><a data-btn class="bt" href="https://wa.me/5583991054520?text=Oi%2C%20La%20Santa%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Docinhos%20de%20chocolate.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir docinhos</a></div></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/pao.jpg" alt="Pão com recheio" loading="lazy" width="1200" height="900"></div><div class="tx"><span class="n">04</span><h3>Pão com recheio</h3><p>Pãozinho dourado, servido no prato com a bandeja da casa.</p><a data-btn class="bt" href="https://wa.me/5583991054520?text=Oi%2C%20La%20Santa%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20P%C3%A3o%20com%20recheio.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir pão</a></div></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/sanduiche.jpg" alt="Doce na chapa" loading="lazy" width="1200" height="900"></div><div class="tx"><span class="n">05</span><h3>Doce na chapa</h3><p>Prato verde da casa com doce dourado e chocolate granulado.</p><a data-btn class="bt" href="https://wa.me/5583991054520?text=Oi%2C%20La%20Santa%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Doce%20na%20chapa.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir doce</a></div></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/vitrine.jpg" alt="Embrulhados da vitrine" loading="lazy" width="1200" height="900"></div><div class="tx"><span class="n">06</span><h3>Embrulhados da vitrine</h3><p>Itens embrulhados em papel alumínio, arrumados em travessas brancas na vitrine.</p><a data-btn class="bt" href="https://wa.me/5583991054520?text=Oi%2C%20La%20Santa%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Embrulhados%20da%20vitrine.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir embrulhados</a></div></article></div></div></section>
+<section class="casa"><div class="wrap"><span class="lab">A casa</span><h2>Mesa posta, parede verde e plantas</h2><p class="t">Um salão claro com cadeiras verdes e rosa, mesas de madeira e a frase da casa na parede. Tem também um cantinho com brinquedos para as crianças.</p><div class="duo"><div class="pic" data-entra="foto"><img src="img/salao.jpg" alt="Salão da La Santa" loading="lazy" width="1200" height="900"></div><div class="pic" data-entra="foto"><img src="img/brinquedos.jpg" alt="Cantinho com brinquedos" loading="lazy" width="1200" height="675"></div></div></div></section>
+<section class="frase"><p data-palavras>Que nunca nos falte doçura</p><small>Escrito na parede da casa</small></section>
+<section class="gal"><div class="wrap"><span class="lab">Por dentro</span><h2>Cantinhos para sentar</h2><div class="g"><div><img src="img/parede.jpg" alt="Parede com a frase da casa" loading="lazy" width="700" height="600"></div><div><img src="img/mesa.jpg" alt="Mesa de madeira com flores" loading="lazy" width="1100" height="1100"></div><div><img src="img/porta.jpg" alt="Varanda com porta branca" loading="lazy" width="1200" height="1100"></div><div><img src="img/jardim.jpg" alt="Varanda com vista para o jardim" loading="lazy" width="1200" height="640"></div><div><img src="img/vitrine.jpg" alt="Vitrine" loading="lazy" width="1200" height="772"></div></div></div></section>
+<section class="dep"><div class="wrap"><span class="lab">No Google</span><h2>Quem deu 5 estrelas</h2><blockquote><p>“Ótimo atendimento! As meninas são super simpáticas. O ambiente é muito agradável, organizado, limpo e bem família. Tem espaço para deixar as crianças e aceita pets também. Dá para perceber que é tudo feito com muita qualidade e o sabor é ótimo, recomendo.”</p><cite>Jamiles S., no Google</cite></blockquote><blockquote><p>“Excelente atendimento, espaço acolhedor, tudo muito limpo e personalizado. Os produtos são de extrema qualidade, fresquinhos, feitos com insumos de primeira qualidade. Preço justíssimo pela qualidade dos produtos. Um destaque especial ao Red Velvet, feito exatamente como tem que ser, com produtos corretos e na medida. Parabéns a todos que fazem a Lá Santa! ❤️”</p><cite>Maria Helena R., no Google</cite></blockquote><blockquote><p>“Fui conhecer o local por indicações. Ambiente muito agradável e aconchegante, equipe de funcionários muito educados e prestativos. A comida é sem igual, várias pratos que chega a ser difícil de escolher. Quem ainda não foi, vale a pena conhecer.”</p><cite>Hugo F., no Google</cite></blockquote></div></section>
+<section class="ped" id="pedido"><div class="wrap"><span class="lab">Monte o pedido</span><h2>O que vai hoje?</h2>
+<form data-pedido="5583991054520" data-oi="Oi, La Santa! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?"><fieldset><legend>Marque o que quer</legend>
+<label><input type="checkbox" value="bomba com chocolate" checked>Bomba com chocolate</label><label><input type="checkbox" value="bolo de chocolate com morangos">Bolo de chocolate com morangos</label><label><input type="checkbox" value="docinhos de chocolate">Docinhos de chocolate</label><label><input type="checkbox" value="pão com recheio">Pão com recheio</label><label><input type="checkbox" value="doce na chapa">Doce na chapa</label><label><input type="checkbox" value="embrulhados da vitrine">Embrulhados da vitrine</label></fieldset>
+<label for="det" style="border:0;background:none;padding:0">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, La Santa! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="bt" href="https://wa.me/5583991054520" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="duv"><div class="wrap"><span class="lab">Dúvidas</span><h2>Antes de pedir</h2>
+<details><summary>Como faço o pedido?</summary><p>Marque o que quer no monte o pedido e envie pelo WhatsApp. A mensagem já sai pronta.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa do WhatsApp.</p></details>
+<details><summary>Dá para ir até a casa?</summary><p>Dá. Fica na R. João Alves de Oliveira, 192, no Centro de Campina Grande, com salão e varanda.</p></details>
+<details><summary>Que dias vocês abrem?</summary><p>De terça a sábado, das 10h às 18h. Segunda e domingo ficam fechados.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Posso levar as crianças?</summary><p>Segundo avaliações de clientes, tem espaço para as crianças. Há um cantinho com brinquedos no salão.</p></details></div></section>
+<section class="hor"><div class="wrap"><span class="lab">Horário e endereço</span><h2>Venha tomar um café</h2><div class="rows"><div><b>Segunda</b><span>Fechado</span></div><div><b>Terça a sábado</b><span>10h às 18h</span></div><div><b>Domingo</b><span>Fechado</span></div></div><address>R. João Alves de Oliveira, 192<br>Centro, Campina Grande - PB, 58400-117</address><a data-btn class="bt" href="https://wa.me/5583991054520?text=Oi%2C%20La%20Santa%21%20Vim%20pelo%20site%20e%20queria%20falar%20com%20voc%C3%AAs." target="_blank" rel="noopener">Chamar no WhatsApp</a></div></section>
+<footer><b>La Santa Doçaria</b><p>Campina Grande, Paraíba</p></footer>
+<a data-btn class="bt fix" id="fix" href="https://wa.me/5583991054520?text=Oi%2C%20La%20Santa%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>addEventListener('scroll',()=>document.getElementById('fix').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script></body></html>
